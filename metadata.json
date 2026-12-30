@@ -1,0 +1,6 @@
+{
+  "name": "CSV Converter Pro",
+  "description": "Offline CSV to Excel (.xlsx) and PDF (.pdf) converter with auto-delimiter detection, single-sheet styled Excel export, A4 landscape multi-page PDF export, 7,442-record stress test, and complete Flutter Android source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
